@@ -1,0 +1,4 @@
+interface:
+  display_name: "Babysit PR"
+  short_description: "Monitor and fix PR checks and reviews in T3 Code"
+  default_prompt: "Use $babysit-pr to monitor this pull request in T3 Code and address CI failures and the findings in dot's review of each pushed commit."
